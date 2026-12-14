@@ -1,0 +1,25 @@
+/* Панель форматирования (B, I, H, цитата, список, ссылка, картинка...) прилипает к верху */
+.compose-form .EasyMDEContainer .editor-toolbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  opacity: 1;
+  background: var(--bg-color, #fcfdff);
+  box-shadow: 0 6px 12px -8px rgba(0, 0, 0, .25);
+}
+
+/* Дополнительные кнопки разметки (toolbar.js) */
+.compose-form .editor-toolbar {
+  white-space: normal;
+}
+
+/* Ряд с кнопками «Сохранить черновик», «Удалить», «Опубликовать» прилипает к низу */
+.compose-form > .form-row-space-between:last-child {
+  position: sticky;
+  bottom: 0;
+  z-index: 50;
+  margin-bottom: 0;
+  padding: 14px 0;
+  background: var(--bg-color, #fcfdff);
+  box-shadow: 0 -6px 12px -8px rgba(0, 0, 0, .25);
+}
